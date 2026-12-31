@@ -645,13 +645,19 @@
         },
         {
           "lane": "Work",
-          "when": "Sep 2025 – Present",
-          "from": 2025.67,
-          "to": "",
+          "when": "Feb 2025 – Sep 2025",
+          "from": 2025.08,
+          "to": 2025.75,
           "title": "Engineer, Network Planning, Integration and Operation",
           "place": "Fiber@Home, Bangladesh",
-          "text": "Plan, integrate and operate the company's fibre network infrastructure.",
-          "tech": []
+          "text": "Planned fibre routes and capacity, integrated new links into the IP/MPLS and GPON network, and resolved faults to keep a nationwide transmission network running.",
+          "tech": [
+            "IP/MPLS",
+            "GPON",
+            "DWDM",
+            "OSPF",
+            "BGP"
+          ]
         },
         {
           "lane": "Work",
