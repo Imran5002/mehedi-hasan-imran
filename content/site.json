@@ -615,7 +615,12 @@
           ],
           "image": "/uploads/dinetrack-myc0zcf4.webp",
           "phone": "",
-          "links": []
+          "links": [
+            {
+              "label": "Live site",
+              "url": "https://script.google.com/macros/s/AKfycbzLOHEZGisU3Ucf2nECmrLyz3_EytedxHjIDansmz0Zs4xY1S9E1vf7hYb6W9wnq8VK/exec"
+            }
+          ]
         }
       ]
     },
