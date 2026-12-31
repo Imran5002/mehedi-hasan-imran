@@ -602,6 +602,29 @@
           }
         },
         {
+          "title": "Portfolio Website with Automatic CV",
+          "summary": "This website, with a built-in editor that updates the site and my CV together.",
+          "points": [
+            "Creates an up-to-date PDF CV from the same content on every save. Trains a small neural network live in the visitor's browser. Publishes changes through GitHub and Vercel in about a minute."
+          ],
+          "tech": [
+            "Next.js",
+            "React",
+            "JavaScript",
+            "Three.js",
+            "GitHub API",
+            "Vercel"
+          ],
+          "image": "/uploads/portfolio-website-myc21zfu.webp",
+          "phone": "",
+          "links": [
+            {
+              "label": "Live site",
+              "url": "https://mehedi-hasan-imran.vercel.app"
+            }
+          ]
+        },
+        {
           "title": "DineTrack",
           "summary": "A web app that tracks restaurant staff hours and calculates their pay.",
           "points": [
