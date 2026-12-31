@@ -1,0 +1,1 @@
+{"name":"mehedi-hasan-imran-portfolio","version":"2.0.0","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start"},"dependencies":{"@fontsource-variable/geist":"^6.0.2","d3-force":"^3.0.1","jspdf":"^4.2.1","motion":"^15.0.4","next":"^16.5.3","react":"^19.3.1","react-dom":"^19.3.1","three":"^0.188.0"}}

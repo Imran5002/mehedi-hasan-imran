@@ -1,0 +1,998 @@
+{
+  "profile": {
+    "name": "Mehedi Hasan Imran",
+    "role": "Data and Network Engineer",
+    "intro": "I build data pipelines, train models and design networks. Now a Master's student in Business Analytics at the University of Oulu.",
+    "summary": "Master's student in Business Analytics at the University of Oulu with experience in network design, network operations and university teaching. Builds data platforms in Python, SQL, Spark, dbt and Airflow. Recent projects include a live electricity price forecast for Finland and tested pipelines over 77M rows of FDA reports. Main author of an IEEE conference paper on deep learning for chest X-ray diagnosis.",
+    "location": "Oulu, Finland",
+    "photo": "/photo.webp",
+    "email": "imranice16@gmail.com",
+    "tel": "+358 41 798 4157",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/mehedi-hasan-imran-mhi"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Imran5002"
+      }
+    ],
+    "facts": [
+      {
+        "value": "77M",
+        "label": "rows of FDA reports processed"
+      },
+      {
+        "value": "8.6M",
+        "label": "hourly electricity records"
+      },
+      {
+        "value": "5.7M",
+        "label": "job ads analysed"
+      },
+      {
+        "value": "5",
+        "label": "research publications"
+      }
+    ],
+    "headline": "Data Engineering | Machine Learning | Network Engineering"
+  },
+  "sections": [
+    {
+      "type": "cards",
+      "title": "What I do",
+      "nav": "",
+      "tone": "dark",
+      "items": [
+        {
+          "title": "Data engineering",
+          "text": "Tested pipelines with Spark, Airflow and dbt, from raw files to dashboards.",
+          "icon": "pipeline",
+          "tech": [],
+          "image": "",
+          "link": ""
+        },
+        {
+          "title": "Machine learning",
+          "text": "Deep learning for medical images and predictive models checked on unseen data.",
+          "icon": "model",
+          "tech": [],
+          "image": "",
+          "link": ""
+        },
+        {
+          "title": "Network engineering",
+          "text": "GPON and MPLS link design, OSPF and BGP routing, and fault resolution.",
+          "icon": "network",
+          "tech": [],
+          "image": "",
+          "link": ""
+        },
+        {
+          "title": "Analytics",
+          "text": "Clear answers from large data with SQL, Power BI and Google Analytics.",
+          "icon": "chart",
+          "tech": [],
+          "image": "",
+          "link": ""
+        }
+      ],
+      "cv": false
+    },
+    {
+      "type": "projects",
+      "title": "Selected projects",
+      "nav": "Projects",
+      "tone": "dark",
+      "items": [
+        {
+          "title": "Finland Electricity Price Forecast",
+          "summary": "A live site that shows the cheapest hours to use electricity, with a five-day forecast.",
+          "points": [
+            "Retrains twice a day on 35K+ hours of prices and updates the site by itself.",
+            "Cuts next-day error by 29% against repeating the last known prices.",
+            "Runs eight data tests before every forecast and stops the update if one fails."
+          ],
+          "tech": [
+            "Python",
+            "SQL",
+            "DuckDB",
+            "LightGBM",
+            "GitHub Actions",
+            "Next.js"
+          ],
+          "image": "/shots/finland.webp",
+          "phone": "/shots/finland-phone.webp",
+          "links": [
+            {
+              "label": "Live site",
+              "url": "https://finland-power-forecast.vercel.app"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/Imran5002/finland-power-forecast"
+            }
+          ],
+          "chart": {
+            "type": "bars",
+            "title": "One-year test on 2026 prices, cents per kWh",
+            "unit": " c",
+            "views": [
+              {
+                "name": "Next-day error",
+                "rows": [
+                  {
+                    "label": "My forecast",
+                    "value": 3.3
+                  },
+                  {
+                    "label": "Repeating the last known day",
+                    "value": 4.7
+                  }
+                ]
+              },
+              {
+                "name": "Cost of 3 hours a day",
+                "rows": [
+                  {
+                    "label": "Average hour",
+                    "value": 7.6
+                  },
+                  {
+                    "label": "Following the forecast",
+                    "value": 4.4
+                  },
+                  {
+                    "label": "Perfect timing",
+                    "value": 3.8
+                  }
+                ]
+              }
+            ],
+            "note": "The test used measured wind power, so live errors will be larger."
+          }
+        },
+        {
+          "title": "Drug Safety Platform",
+          "summary": "Turns raw FDA side effect reports into tested drug safety signals.",
+          "points": [
+            "Processes 77M rows from 15 quarterly releases.",
+            "Flags all 48 known side effects in the validation list.",
+            "Removes 134K+ duplicate cases before any statistics are run."
+          ],
+          "tech": [
+            "Python",
+            "SQL",
+            "Spark",
+            "Delta Lake",
+            "Airflow",
+            "dbt",
+            "PostgreSQL"
+          ],
+          "image": "/shots/drug.webp",
+          "phone": "",
+          "links": [
+            {
+              "label": "Dashboard",
+              "url": "https://imran5002.github.io/drug-safety-platform/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/Imran5002/drug-safety-platform"
+            }
+          ],
+          "chart": {
+            "type": "bars",
+            "title": "Drug and reaction pairs flagged as signals",
+            "unit": "%",
+            "views": [
+              {
+                "name": "Validation",
+                "rows": [
+                  {
+                    "label": "Known side effects, 48 of 48",
+                    "value": 100
+                  },
+                  {
+                    "label": "Unrelated pairs, 2 of 51",
+                    "value": 4
+                  }
+                ]
+              },
+              {
+                "name": "Drug name matching",
+                "rows": [
+                  {
+                    "label": "My method, correct answers",
+                    "value": 99.5
+                  },
+                  {
+                    "label": "RxNorm approximate search, correct answers",
+                    "value": 84.8
+                  }
+                ]
+              }
+            ],
+            "note": "These are reports, not proven side effects."
+          }
+        },
+        {
+          "title": "European Electricity Market",
+          "summary": "A daily pipeline for prices, generation and cross-border flows in ten countries.",
+          "points": [
+            "Processes 8.6M+ hourly records incrementally.",
+            "Runs automated data tests and CI.",
+            "Shows solar power earning less of the average price in all ten countries."
+          ],
+          "tech": [
+            "Python",
+            "SQL",
+            "Spark",
+            "Delta Lake",
+            "Airflow",
+            "dbt",
+            "PostgreSQL",
+            "Docker"
+          ],
+          "image": "/shots/power.webp",
+          "phone": "",
+          "links": [
+            {
+              "label": "Dashboard",
+              "url": "https://imran5002.github.io/europe-power-platform/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/Imran5002/europe-power-platform"
+            }
+          ],
+          "chart": {
+            "type": "lines",
+            "title": "What solar earned, as a share of the average power price",
+            "unit": "%",
+            "views": [
+              {
+                "name": "Germany",
+                "rows": [
+                  {
+                    "label": "2023",
+                    "value": 76
+                  },
+                  {
+                    "label": "2024",
+                    "value": 59
+                  },
+                  {
+                    "label": "2025",
+                    "value": 52
+                  },
+                  {
+                    "label": "2026",
+                    "value": 52
+                  }
+                ]
+              },
+              {
+                "name": "Austria",
+                "rows": [
+                  {
+                    "label": "2023",
+                    "value": 75
+                  },
+                  {
+                    "label": "2024",
+                    "value": 65
+                  },
+                  {
+                    "label": "2025",
+                    "value": 50
+                  },
+                  {
+                    "label": "2026",
+                    "value": 51
+                  }
+                ]
+              },
+              {
+                "name": "Belgium",
+                "rows": [
+                  {
+                    "label": "2023",
+                    "value": 78
+                  },
+                  {
+                    "label": "2024",
+                    "value": 56
+                  },
+                  {
+                    "label": "2025",
+                    "value": 51
+                  },
+                  {
+                    "label": "2026",
+                    "value": 56
+                  }
+                ]
+              },
+              {
+                "name": "Czech Republic",
+                "rows": [
+                  {
+                    "label": "2023",
+                    "value": 80
+                  },
+                  {
+                    "label": "2024",
+                    "value": 63
+                  },
+                  {
+                    "label": "2025",
+                    "value": 57
+                  },
+                  {
+                    "label": "2026",
+                    "value": 55
+                  }
+                ]
+              },
+              {
+                "name": "France",
+                "rows": [
+                  {
+                    "label": "2023",
+                    "value": 86
+                  },
+                  {
+                    "label": "2024",
+                    "value": 68
+                  },
+                  {
+                    "label": "2025",
+                    "value": 59
+                  },
+                  {
+                    "label": "2026",
+                    "value": 57
+                  }
+                ]
+              },
+              {
+                "name": "Hungary",
+                "rows": [
+                  {
+                    "label": "2023",
+                    "value": 81
+                  },
+                  {
+                    "label": "2024",
+                    "value": 63
+                  },
+                  {
+                    "label": "2025",
+                    "value": 58
+                  },
+                  {
+                    "label": "2026",
+                    "value": 57
+                  }
+                ]
+              },
+              {
+                "name": "Netherlands",
+                "rows": [
+                  {
+                    "label": "2023",
+                    "value": 65
+                  },
+                  {
+                    "label": "2024",
+                    "value": 49
+                  },
+                  {
+                    "label": "2025",
+                    "value": 45
+                  },
+                  {
+                    "label": "2026",
+                    "value": 48
+                  }
+                ]
+              },
+              {
+                "name": "Poland",
+                "rows": [
+                  {
+                    "label": "2023",
+                    "value": 90
+                  },
+                  {
+                    "label": "2024",
+                    "value": 75
+                  },
+                  {
+                    "label": "2025",
+                    "value": 65
+                  },
+                  {
+                    "label": "2026",
+                    "value": 57
+                  }
+                ]
+              },
+              {
+                "name": "Slovenia",
+                "rows": [
+                  {
+                    "label": "2023",
+                    "value": 81
+                  },
+                  {
+                    "label": "2024",
+                    "value": 67
+                  },
+                  {
+                    "label": "2025",
+                    "value": 63
+                  },
+                  {
+                    "label": "2026",
+                    "value": 58
+                  }
+                ]
+              },
+              {
+                "name": "Switzerland",
+                "rows": [
+                  {
+                    "label": "2023",
+                    "value": 80
+                  },
+                  {
+                    "label": "2024",
+                    "value": 62
+                  },
+                  {
+                    "label": "2025",
+                    "value": 59
+                  },
+                  {
+                    "label": "2026",
+                    "value": 60
+                  }
+                ]
+              }
+            ],
+            "note": "2026 runs to 21 December."
+          }
+        },
+        {
+          "title": "Skill Compass",
+          "summary": "Shows which tech skill opens the most new jobs, from Swedish job ads.",
+          "points": [
+            "Reads 5.7M ads from 2019 to 2026 and finds 124 tech skills.",
+            "Stays current through a live API feed.",
+            "Reduces them to 3.7M different jobs by removing copies."
+          ],
+          "tech": [
+            "Python",
+            "SQL",
+            "DuckDB",
+            "dbt",
+            "Dagster",
+            "Docker"
+          ],
+          "image": "/shots/skill.webp",
+          "phone": "",
+          "links": [
+            {
+              "label": "Dashboard",
+              "url": "https://imran5002.github.io/skill-compass/"
+            },
+            {
+              "label": "Code",
+              "url": "https://github.com/Imran5002/skill-compass"
+            }
+          ],
+          "chart": {
+            "type": "bars",
+            "title": "Skills named in job ads, last 12 months",
+            "unit": "%",
+            "views": [
+              {
+                "name": "Data engineer",
+                "rows": [
+                  {
+                    "label": "SQL",
+                    "value": 52
+                  },
+                  {
+                    "label": "Data modelling",
+                    "value": 49
+                  },
+                  {
+                    "label": "Python",
+                    "value": 38.4
+                  },
+                  {
+                    "label": "Azure",
+                    "value": 31.1
+                  },
+                  {
+                    "label": "ETL/ELT",
+                    "value": 30.9
+                  }
+                ]
+              },
+              {
+                "name": "Data analyst",
+                "rows": [
+                  {
+                    "label": "SQL",
+                    "value": 37.2
+                  },
+                  {
+                    "label": "Python",
+                    "value": 31.5
+                  },
+                  {
+                    "label": "Data modelling",
+                    "value": 27.4
+                  },
+                  {
+                    "label": "Agile/Scrum",
+                    "value": 14.7
+                  },
+                  {
+                    "label": "Power BI",
+                    "value": 13.9
+                  }
+                ]
+              }
+            ],
+            "note": "Sweden only: 999 data engineer and 409 data analyst jobs."
+          }
+        },
+        {
+          "title": "Fantasy Football Modeling",
+          "summary": "Weekly NFL player projections, tested in thousands of simulated leagues.",
+          "points": [
+            "Raises simulated win rate from 42% to 56% against season averages.",
+            "Built on five seasons of data from six public sources.",
+            "Matches free expert rankings, but does not beat them."
+          ],
+          "tech": [
+            "Python",
+            "SQL",
+            "MySQL",
+            "Docker"
+          ],
+          "image": "",
+          "phone": "",
+          "links": [
+            {
+              "label": "Code",
+              "url": "https://github.com/Imran5002/fantasy-football-modeling"
+            }
+          ],
+          "chart": {
+            "type": "bars",
+            "title": "Simulated win rate on the 2025 season",
+            "unit": "%",
+            "views": [
+              {
+                "name": "Win rate",
+                "rows": [
+                  {
+                    "label": "Season average",
+                    "value": 42.3
+                  },
+                  {
+                    "label": "My model",
+                    "value": 56.3
+                  },
+                  {
+                    "label": "Expert consensus",
+                    "value": 57.5
+                  }
+                ]
+              }
+            ],
+            "note": "The 2025 season was held out until the design was final."
+          }
+        }
+      ]
+    },
+    {
+      "type": "story",
+      "title": "From raw data to a live product",
+      "nav": "",
+      "tone": "dark",
+      "items": [
+        {
+          "title": "Collect",
+          "text": "Raw data comes in from files and APIs: FDA reports, job ads and hourly electricity prices."
+        },
+        {
+          "title": "Clean and test",
+          "text": "SQL, Spark and dbt turn it into tables. Data tests stop bad rows before they spread."
+        },
+        {
+          "title": "Train",
+          "text": "Models learn from the past and are judged on data they have never seen."
+        },
+        {
+          "title": "Ship",
+          "text": "The result goes live as a dashboard or website that updates by itself."
+        }
+      ]
+    },
+    {
+      "type": "timeline",
+      "title": "Career and education",
+      "nav": "Career",
+      "tone": "light",
+      "items": [
+        {
+          "lane": "Study",
+          "when": "Sep 2026 – Present",
+          "from": 2026.67,
+          "to": "",
+          "title": "Master's in Business Analytics",
+          "place": "University of Oulu, Finland",
+          "text": "Department of Computer Science and Engineering",
+          "tech": []
+        },
+        {
+          "lane": "Work",
+          "when": "Sep 2025 – Present",
+          "from": 2025.67,
+          "to": "",
+          "title": "Engineer, Network Planning, Integration and Operation",
+          "place": "Fiber@Home, Bangladesh",
+          "text": "Plan, integrate and operate the company's fibre network infrastructure.",
+          "tech": []
+        },
+        {
+          "lane": "Work",
+          "when": "Dec 2021 – Jan 2025",
+          "from": 2021.92,
+          "to": 2025.08,
+          "title": "Lecturer, Information and Communication Engineering",
+          "place": "Bangladesh Army University of Engineering and Technology (BAUET), Natore",
+          "text": "Taught ICE students, published deep learning research and served as ICT Club Vice President.",
+          "tech": [
+            "Deep learning",
+            "Computer vision"
+          ]
+        },
+        {
+          "lane": "Work",
+          "when": "Apr 2020 – Nov 2021",
+          "from": 2020.25,
+          "to": 2021.92,
+          "title": "Network Engineer, Network Design Team",
+          "place": "SpeedNet, Khulna",
+          "text": "Designed protected GPON/MPLS client links and resolved OSPF, BGP, OLT, router and switch faults.",
+          "tech": [
+            "OSPF",
+            "BGP",
+            "MPLS",
+            "GPON",
+            "OLT",
+            "Routers",
+            "Switches"
+          ]
+        },
+        {
+          "lane": "Work",
+          "when": "",
+          "from": "",
+          "to": "",
+          "title": "Intern, Telephone and Internet Connectivity",
+          "place": "Bangladesh Telecommunications Company Limited (BTCL), Rajshahi",
+          "text": "Learned maintenance and working procedures for telephone and internet connectivity.",
+          "tech": [],
+          "show": "cv"
+        },
+        {
+          "lane": "Study",
+          "when": "2020",
+          "from": 2020,
+          "to": 2020,
+          "title": "BSc in Information and Communication Engineering",
+          "place": "Bangladesh Army University of Engineering and Technology (BAUET), Natore",
+          "text": "CGPA 3.98 / 4.00",
+          "tech": []
+        },
+        {
+          "lane": "Study",
+          "when": "2014",
+          "from": 2014,
+          "to": 2014,
+          "title": "Higher Secondary Certificate (HSC), Science",
+          "place": "Cantonment College Jashore",
+          "text": "GPA 4.90 / 5.00",
+          "tech": [],
+          "show": "cv"
+        },
+        {
+          "lane": "Study",
+          "when": "2012",
+          "from": 2012,
+          "to": 2012,
+          "title": "Secondary School Certificate (SSC), Science",
+          "place": "MKSM High School",
+          "text": "GPA 5.00 / 5.00",
+          "tech": [],
+          "show": "cv"
+        },
+        {
+          "lane": "Clubs",
+          "when": "Feb 2022 – Jan 2025",
+          "from": 2022.08,
+          "to": 2025.08,
+          "title": "Vice President, ICT Club",
+          "place": "Bangladesh Army University of Engineering and Technology (BAUET), Natore",
+          "text": "",
+          "tech": []
+        },
+        {
+          "lane": "Clubs",
+          "when": "Jan 2017 – Feb 2018",
+          "from": 2017,
+          "to": 2018.16,
+          "title": "General Secretary, ICT, Robotics and Career Clubs",
+          "place": "Bangladesh Army University of Engineering and Technology (BAUET), Natore",
+          "text": "",
+          "tech": []
+        }
+      ]
+    },
+    {
+      "type": "skills",
+      "title": "Skills, and where I used them",
+      "nav": "Skills",
+      "tone": "dark",
+      "items": [
+        {
+          "title": "Data engineering",
+          "items": [
+            "Spark",
+            "Delta Lake",
+            "Airflow",
+            "dbt",
+            "Dagster",
+            "Docker"
+          ]
+        },
+        {
+          "title": "Databases",
+          "items": [
+            "PostgreSQL",
+            "MySQL",
+            "DuckDB",
+            "SQLite"
+          ]
+        },
+        {
+          "title": "Networking",
+          "items": [
+            "OSPF",
+            "BGP",
+            "MPLS",
+            "GPON",
+            "OLT",
+            "Routers",
+            "Switches"
+          ]
+        },
+        {
+          "title": "Analytics and ML",
+          "items": [
+            "LightGBM",
+            "Deep learning",
+            "Computer vision",
+            "Power BI",
+            "Google Analytics",
+            "Excel",
+            "MATLAB"
+          ]
+        },
+        {
+          "title": "Programming",
+          "items": [
+            "Python",
+            "SQL",
+            "C",
+            "C++",
+            "Java",
+            "PHP",
+            "JavaScript",
+            "Next.js"
+          ]
+        },
+        {
+          "title": "Tools",
+          "items": [
+            "GitHub",
+            "GitHub Actions",
+            "Linux",
+            "Bootstrap",
+            "Android Studio",
+            "Arduino",
+            "Figma",
+            "HTML",
+            "CSS"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Robotics and software",
+      "nav": "",
+      "tone": "dark",
+      "items": [
+        {
+          "title": "IoT Robot Knightshade",
+          "text": "Rocker-bogie robot for surveillance and stair climbing. I developed the manual control algorithms and the IoT control system.",
+          "icon": "",
+          "tech": [
+            "Arduino",
+            "ESP8266"
+          ],
+          "image": "",
+          "link": ""
+        },
+        {
+          "title": "Surveillance Drone",
+          "text": "Quadcopter with GPS and video transmission, built to university security requirements.",
+          "icon": "",
+          "tech": [
+            "GPS",
+            "Mission Planner"
+          ],
+          "image": "",
+          "link": ""
+        },
+        {
+          "title": "University Result and Attendance System",
+          "text": "Web application that replaces manual registration, results and attendance.",
+          "icon": "",
+          "tech": [
+            "PHP",
+            "JavaScript",
+            "Bootstrap"
+          ],
+          "image": "",
+          "link": ""
+        },
+        {
+          "title": "Smart Car",
+          "text": "Robot with line following, water detection and obstacle detection.",
+          "icon": "",
+          "tech": [
+            "Arduino"
+          ],
+          "image": "",
+          "link": "",
+          "show": "site"
+        },
+        {
+          "title": "Alumni Information App",
+          "text": "Android app that helps an institution reach its graduates.",
+          "icon": "",
+          "tech": [
+            "Android Studio",
+            "SQLite"
+          ],
+          "image": "",
+          "link": "",
+          "show": "site"
+        },
+        {
+          "title": "Online Food Ordering System",
+          "text": "Web application that replaces manual food ordering.",
+          "icon": "",
+          "tech": [
+            "PHP",
+            "JavaScript",
+            "Bootstrap"
+          ],
+          "image": "",
+          "link": "",
+          "show": "site"
+        },
+        {
+          "title": "Other work",
+          "text": "Alumni information app for Android (SQLite), online food ordering system (PHP), Arduino smart car.",
+          "icon": "",
+          "tech": [],
+          "image": "",
+          "link": "",
+          "show": "cv"
+        }
+      ],
+      "cv": true
+    },
+    {
+      "type": "papers",
+      "title": "Publications",
+      "nav": "Research",
+      "tone": "light",
+      "items": [
+        {
+          "title": "CNN-SaDE: An Advanced Deep CNN Model Enhanced by Self-Adaptive Differential Evolution and Strategic Feature Reduction Techniques for Lymphoma Diagnosis",
+          "authors": "",
+          "venue": "Indonesian Journal of Electrical Engineering and Computer Science",
+          "year": "2025",
+          "url": ""
+        },
+        {
+          "title": "Cat-CNN: Human Eye Cataract Detection from Color Fundus Photograph with Deep CNN with Optimized Cascaded Network",
+          "authors": "Islam, M. S., Bappy, M. T. A., Shawon, J. A., Hasan, M., Rahman, W., Akter, L.",
+          "venue": "IEEE SPICSCON",
+          "year": "2024",
+          "url": "https://doi.org/10.1109/SPICSCON64195.2024.10941258"
+        },
+        {
+          "title": "Automatic Classification and Localization of Lung Diseases from Chest X-Ray Images using Deep Learning",
+          "authors": "Imran, M. H., Shill, P. C.",
+          "venue": "IEEE ICRASET",
+          "year": "2023",
+          "url": "https://doi.org/10.1109/ICRASET59632.2023.10420300"
+        },
+        {
+          "title": "Suspicious Behavior Detection in Smart Class Room: Computer Vision Approach",
+          "authors": "",
+          "venue": "BAUET Journal, 2(2)",
+          "year": "2020",
+          "url": ""
+        },
+        {
+          "title": "Performance Analysis of Different OpenFlow based Controller Over Software Defined Networking",
+          "authors": "Shamim, S. M., Shisir, S., Hasan, A., Hasan, M., Hossain, A.",
+          "venue": "Global Journal of Computer Science and Technology, 18(1)",
+          "year": "2018",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "type": "lists",
+      "title": "Certificates, awards and languages",
+      "nav": "",
+      "tone": "light",
+      "items": [
+        {
+          "title": "Certificates and training",
+          "items": [
+            "Google Analytics Certification, Google, October 2026 (Certificate ID 198143847)",
+            "Data Analytics with Excel and Power BI, Tutorials Point Bangladesh, 2025",
+            "Certified Ethical Hacking (CEH) course, 12 days, and CyberSAFE course, 4 days, DASPiB",
+            "Cyber Security for Information Age: Practices and Challenges, IUT and MIST",
+            "Time Series Analysis and Model Evaluation workshop; Mobile Game and App Development, ICT Ministry"
+          ]
+        },
+        {
+          "title": "Awards",
+          "items": [
+            "Dean's Award for academic excellence, four times",
+            "BAUET Academic Excellence Scholarship, 7 of 8 semesters",
+            "Champion, BAUET Inter-University Tech Fair 2018 and Intra-University Tech Fair 2019",
+            "Second Runner-up, BIAUST EEE Day 2019; 4th place, BAUET Programming Contest 2019"
+          ]
+        },
+        {
+          "title": "Languages",
+          "items": [
+            "English, fluent",
+            "Finnish, beginner (5 ECTS)",
+            "Bangla, native"
+          ]
+        }
+      ]
+    }
+  ]
+}
