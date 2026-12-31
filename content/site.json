@@ -660,8 +660,11 @@
           "to": 2025.08,
           "title": "Lecturer, Information and Communication Engineering",
           "place": "Bangladesh Army University of Engineering and Technology (BAUET), Natore",
-          "text": "Taught ICE students, published deep learning research and served as ICT Club Vice President.",
+          "text": "Taught Python, C++ and web programming under an outcome-based education (OBE) curriculum. Published deep learning research and led the ICT and Robotics Clubs as Vice President.",
           "tech": [
+            "Python",
+            "C++",
+            "Web programming",
             "Deep learning",
             "Computer vision"
           ]
