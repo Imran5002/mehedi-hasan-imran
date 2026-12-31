@@ -1,6 +1,6 @@
 {
   "profile": {
-    "name": "Mehedi Hasan Imran",
+    "name": "Mehedi Imran",
     "role": "Data Engineer | AI, ML, DL | Data Analytics",
     "intro": "I started with the networks that carry data. Now I build the pipelines, machine learning and deep learning models that make sense of it. Master's student in Business Analytics, Department of Computer Science and Engineering, University of Oulu.",
     "summary": "Master's student in Business Analytics at the University of Oulu with experience in network design, network operations and university teaching. Builds data platforms in Python, SQL, Spark, dbt and Airflow. Recent projects include a live electricity price forecast for Finland and tested pipelines over 77M rows of FDA reports. Main author of an IEEE conference paper on deep learning for chest X-ray diagnosis.",
