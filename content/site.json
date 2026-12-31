@@ -905,18 +905,6 @@
           "link": ""
         },
         {
-          "title": "University Result and Attendance System",
-          "text": "Web application that replaces manual registration, results and attendance.",
-          "icon": "",
-          "tech": [
-            "PHP",
-            "JavaScript",
-            "Bootstrap"
-          ],
-          "image": "",
-          "link": ""
-        },
-        {
           "title": "Smart Car",
           "text": "Robot with line following, water detection and obstacle detection.",
           "icon": "",
@@ -926,40 +914,6 @@
           "image": "",
           "link": "",
           "show": "site"
-        },
-        {
-          "title": "Alumni Information App",
-          "text": "Android app that helps an institution reach its graduates.",
-          "icon": "",
-          "tech": [
-            "Android Studio",
-            "SQLite"
-          ],
-          "image": "",
-          "link": "",
-          "show": "site"
-        },
-        {
-          "title": "Online Food Ordering System",
-          "text": "Web application that replaces manual food ordering.",
-          "icon": "",
-          "tech": [
-            "PHP",
-            "JavaScript",
-            "Bootstrap"
-          ],
-          "image": "",
-          "link": "",
-          "show": "site"
-        },
-        {
-          "title": "Other work",
-          "text": "Alumni information app for Android (SQLite), online food ordering system (PHP), Arduino smart car.",
-          "icon": "",
-          "tech": [],
-          "image": "",
-          "link": "",
-          "show": "cv"
         }
       ],
       "cv": true
