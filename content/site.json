@@ -713,14 +713,18 @@
         },
         {
           "lane": "Work",
-          "when": "",
-          "from": "",
-          "to": "",
+          "when": "Sep 2019 – Oct 2019",
+          "from": 2019.67,
+          "to": 2019.83,
           "title": "Intern, Telephone and Internet Connectivity",
-          "place": "Bangladesh Telecommunications Company Limited (BTCL), Rajshahi",
+          "place": "Bangladesh Telecommunications Company Limited (BTCL), Rajshahi, Bangladesh",
           "text": "Learned maintenance and working procedures for telephone and internet connectivity.",
-          "tech": [],
-          "show": "cv"
+          "tech": [
+            "Networking",
+            "OLT",
+            "Router",
+            "Switch"
+          ]
         },
         {
           "lane": "Study",
