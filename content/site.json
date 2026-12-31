@@ -954,13 +954,6 @@
       "tone": "light",
       "items": [
         {
-          "title": "CNN-SaDE: An Advanced Deep CNN Model Enhanced by Self-Adaptive Differential Evolution and Strategic Feature Reduction Techniques for Lymphoma Diagnosis",
-          "authors": "",
-          "venue": "Indonesian Journal of Electrical Engineering and Computer Science",
-          "year": "2025",
-          "url": ""
-        },
-        {
           "title": "Cat-CNN: Human Eye Cataract Detection from Color Fundus Photograph with Deep CNN with Optimized Cascaded Network",
           "authors": "Islam, M. S., Bappy, M. T. A., Shawon, J. A., Hasan, M., Rahman, W., Akter, L.",
           "venue": "IEEE SPICSCON",
