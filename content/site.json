@@ -645,6 +645,24 @@
         },
         {
           "lane": "Work",
+          "when": "Oct 2025 – Aug 2026",
+          "from": 2025.75,
+          "to": 2026.67,
+          "title": "Network Engineer, Network Design Team",
+          "place": "SpeedNet, Khulna, Bangladesh",
+          "text": "Planned and designed client networks, configured routers and switches with OSPF and BGP, and resolved client connectivity problems.",
+          "tech": [
+            "OSPF",
+            "BGP",
+            "MPLS",
+            "GPON",
+            "OLT",
+            "Routers",
+            "Switches"
+          ]
+        },
+        {
+          "lane": "Work",
           "when": "Feb 2025 – Sep 2025",
           "from": 2025.08,
           "to": 2025.75,
