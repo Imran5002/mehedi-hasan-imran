@@ -1025,6 +1025,16 @@
       "tone": "dark",
       "items": [
         {
+          "title": "Google Analytics Certification (2026)",
+          "group": "Certificate",
+          "org": "",
+          "when": "",
+          "text": "",
+          "tech": [],
+          "url": "",
+          "image": "/uploads/google-analytics-mydhclhf.webp"
+        },
+        {
           "title": "Research Paper, IEEE SPICSCON 2024",
           "group": "Certificate",
           "org": "",
@@ -1043,6 +1053,36 @@
           "tech": [],
           "url": "",
           "image": "/uploads/bauet-job-mydbhxls.webp"
+        },
+        {
+          "title": "Cyber Security for Information Age: Practices and Challenges",
+          "group": "Certificate",
+          "org": "",
+          "when": "",
+          "text": "",
+          "tech": [],
+          "url": "",
+          "image": "/uploads/all-achievement-certificate-page-0001-mydhf0nd.webp"
+        },
+        {
+          "title": "Ethical Hacking Training (CEH Course, 12 Days)",
+          "group": "Certificate",
+          "org": "",
+          "when": "",
+          "text": "",
+          "tech": [],
+          "url": "",
+          "image": "/uploads/all-achievement-certificate-page-0003-mydhhf76.webp"
+        },
+        {
+          "title": "CyberSAFE: Securing Assets for the End User (4 Days)",
+          "group": "Certificate",
+          "org": "",
+          "when": "",
+          "text": "",
+          "tech": [],
+          "url": "",
+          "image": "/uploads/all-achievement-certificate-page-0002-mydhgduz.webp"
         },
         {
           "title": "Time Series Analysis Workshop",
@@ -1073,6 +1113,16 @@
           "tech": [],
           "url": "",
           "image": "/uploads/powerpointcertificate-page-0001-mydh6q67.webp"
+        },
+        {
+          "title": "Introduction to Data Analytics",
+          "group": "Certificate",
+          "org": "",
+          "when": "",
+          "text": "",
+          "tech": [],
+          "url": "",
+          "image": "/uploads/dataanalyticscertificate-page-0001-mydh90yo.webp"
         }
       ]
     }
