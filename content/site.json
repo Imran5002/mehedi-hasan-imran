@@ -1017,6 +1017,24 @@
           ]
         }
       ]
+    },
+    {
+      "type": "certs",
+      "title": "Certificates and achievements",
+      "nav": "Certificates",
+      "tone": "dark",
+      "items": [
+        {
+          "title": "Experience Certificate, Lecturer in ICE",
+          "group": "Certificate",
+          "org": "",
+          "when": "",
+          "text": "",
+          "tech": [],
+          "url": "",
+          "image": "/uploads/bauet-job-mydbhxls.webp"
+        }
+      ]
     }
   ]
 }
