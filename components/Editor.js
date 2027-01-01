@@ -42,7 +42,7 @@ const Fields = ({ o, set, up, skip = [], make }) => (o && typeof o === 'object' 
 /* ---------- the page with its controls ---------- */
 export default function Editor({ saved, wrap = (c) => c, onClose }) {
   const base = JSON.stringify(saved), [c, setC] = useState(saved), [pw, setPw] = useState(''), [msg, setMsg] = useState('Every section has its own Add button. Save puts your changes live.'), [busy, setBusy] = useState(false), [ver, setVer] = useState(0), [panel, setPanel] = useState(null), [form, setForm] = useState(null), [pick, setPick] = useState(false), [dirty, setDirty] = useState(false);
-  const past = useRef([]), last = useRef(0), now = useRef(c), files = useRef({}), cv = useRef(null); now.current = c;
+  const past = useRef([]), last = useRef(0), now = useRef(c), files = useRef({}), live = useRef(saved), cv = useRef(null); now.current = c;
   const store = (n) => { const used = JSON.stringify(n), keepF = Object.fromEntries(Object.entries(files.current).filter(([p]) => used.includes(p))); try { localStorage.setItem(KEY, JSON.stringify({ base, now: n, files: keepF })); } catch { try { localStorage.setItem(KEY, JSON.stringify({ base, now: n, files: {} })); } catch {} } };
   useEffect(() => { try { const d = JSON.parse(localStorage.getItem(KEY)); if (d?.base === base && valid(d.now)) { files.current = d.files || {}; Object.entries(files.current).forEach(([p, x]) => { local[p] = `data:image/webp;base64,${x}`; }); setC(d.now); setDirty(JSON.stringify(d.now) !== base); setVer((v) => v + 1); } } catch {} }, [base]);
   const keep = (n) => { setC(n); setDirty(true); store(n); };
@@ -58,7 +58,7 @@ export default function Editor({ saved, wrap = (c) => c, onClose }) {
   }, 160);
   const list = (si, i, sub, f) => { const s = now.current.sections[si]; one(si, sub == null ? { ...s, items: f(s.items, i) } : { ...s, items: s.items.map((l, k) => (k === sub ? { ...l, items: f(l.items, i) } : l)) }); };
   const edit = {
-    Own, Tools, cv, add: (si, a) => setForm({ c: now.current, f: { kind: a.kind, si, sub: a.sub } }), edit: (si, i, sub) => { const s = now.current.sections[si], lane = s.items[i]?.lane; setForm({ c: now.current, f: { kind: s.type === 'timeline' ? { Work: 'job', Study: 'study', Clubs: 'club' }[lane] || 'job' : s.type === 'lists' ? 'entry' : { projects: 'project', skills: 'skill', papers: 'paper', cards: 'card', gallery: 'photo', story: 'step' }[s.type], si, sub, i } }); },
+    Own, Tools, cv, add: (si, a) => setForm({ c: now.current, f: { kind: a.kind, si, sub: a.sub } }), edit: (si, i, sub) => { const s = now.current.sections[si], lane = s.items[i]?.lane; setForm({ c: now.current, f: { kind: s.type === 'timeline' ? { Work: 'job', Study: 'study', Clubs: 'club' }[lane] || 'job' : s.type === 'lists' ? 'entry' : { projects: 'project', skills: 'skill', papers: 'paper', cards: 'card', gallery: 'photo', certs: 'scan', story: 'step' }[s.type], si, sub, i } }); },
     del: (si, i, sub) => { list(si, i, sub, (a, k) => a.filter((_, j) => j !== k)); setMsg(gone); }, up: (si, i, sub) => list(si, i, sub, (a, k) => swap(a, k, k - 1)),
     move: (si, d) => { setS(swap(now.current.sections, si, si + d)); show(si + d); }, hide: (si) => one(si, { ...now.current.sections[si], hidden: !now.current.sections[si].hidden }), drop: (si) => { setS(now.current.sections.filter((_, j) => j !== si)); setMsg(gone); }, open: (x) => { setPanel(x); setVer((v) => v + 1); },
     newList: (si) => { const s = now.current.sections[si]; one(si, { ...s, items: [...s.items, { title: 'New list', items: ['First entry'] }] }); setPanel(si); setVer((v) => v + 1); },
@@ -68,9 +68,12 @@ export default function Editor({ saved, wrap = (c) => c, onClose }) {
   const done = (content, what, again, si, name) => { const cvText = (x) => JSON.stringify(cvData(x).blocks.map((b) => b.entries.map(({ ref, ...o }) => o))) + JSON.stringify(cvData(x).links), inCv = cvText(content) !== cvText(now.current); document.activeElement?.blur?.(); change(content); setMsg(`${what}${inCv ? ' The CV is updated too.' : ''} Press Save to publish.`); setForm(again ? { c: content, f: again } : null); if (!again) show(si, name); };
   async function save() {
     setBusy(true); setMsg('Saving…'); const used = JSON.stringify(c), send = Object.fromEntries(Object.entries(files.current).filter(([p]) => used.includes(p)));
+    const post = async (content, part) => { const r = await fetch('/api/save', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ password: pw, content, files: part }) }); return { ok: r.ok, j: await r.json().catch(() => null) }; };
+    // The server takes about 4 MB at a time, so many pictures go up in parts before the text that uses them.
+    const parts = [{}]; let size = 0; for (const [p, x] of Object.entries(send)) { if (size && size + x.length > 3e6) { parts.push({}); size = 0; } parts.at(-1)[p] = x; size += x.length; }
     try {
-      const r = await fetch('/api/save', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ password: pw, content: c, files: send }) }), j = await r.json().catch(() => null);
-      if (r.ok && j) { files.current = {}; setDirty(false); store(c); setMsg('Saved. The live site and the CV update in about a minute.'); } else setMsg(j?.error || 'Saving works on your live website, once it is set up. Your changes are kept in this browser.');
+      let r; for (let i = 0; i < parts.length; i++) { const end = i === parts.length - 1; if (parts.length > 1) setMsg(`Saving, part ${i + 1} of ${parts.length}…`); r = await post(end ? c : live.current, parts[i]); if (!r.ok || !r.j) break; }
+      if (r.ok && r.j) { files.current = {}; live.current = c; setDirty(false); store(c); setMsg('Saved. The live site and the CV update in about a minute.'); } else setMsg(r.j?.error || 'Saving works on your live website, once it is set up. Your changes are kept in this browser.');
     } catch { setMsg('Could not reach the server. Your changes are kept in this browser.'); } finally { setBusy(false); }
   }
   const S = c.sections, bar = <><button className="pri" onClick={() => setPick(true)}>+ Add</button><button onClick={() => cv.current?.showModal()}>CV</button><button onClick={undo}>Undo</button><button onClick={() => { setPanel(panel === null ? 'all' : null); setVer((v) => v + 1); }}>{panel === null ? 'All settings' : 'Close settings'}</button></>;
