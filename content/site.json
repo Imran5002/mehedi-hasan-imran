@@ -1009,12 +1009,6 @@
             "Survival and Beginners' Finnish 1",
             "Bangla, native"
           ]
-        },
-        {
-          "title": "New list",
-          "items": [
-            "First entry"
-          ]
         }
       ]
     },
@@ -1027,192 +1021,221 @@
         {
           "title": "Google Analytics Certification (2026)",
           "group": "Certificate",
-          "org": "",
-          "when": "",
-          "text": "",
-          "tech": [],
-          "url": "",
+          "org": "Google",
+          "when": "Oct 2026",
+          "text": "Shows that I can set up and structure a Google Analytics property and use its reports.",
+          "tech": [
+            "Google Analytics"
+          ],
+          "url": "https://skillshop.credential.net/b2cdc55d-09b9-4329-bd82-fa81614bf1fa",
           "image": "/uploads/google-analytics-mydhclhf.webp"
         },
         {
           "title": "Research Paper, IEEE SPICSCON 2024",
           "group": "Certificate",
-          "org": "",
-          "when": "",
-          "text": "",
-          "tech": [],
-          "url": "",
+          "org": "IEEE Bangladesh Section",
+          "when": "Nov 2024",
+          "text": "Co-author of Cat-CNN, a deep learning model that detects cataract from color fundus photographs. The certificate is in the name of the first author, Md. Sariful Islam.",
+          "tech": [
+            "Deep learning",
+            "Computer vision"
+          ],
+          "url": "https://doi.org/10.1109/SPICSCON64195.2024.10941258",
           "image": "/uploads/conference-certificate-page-0001-mydbl49t.webp"
         },
         {
           "title": "Experience Certificate, Lecturer in ICE",
           "group": "Certificate",
-          "org": "",
-          "when": "",
-          "text": "",
+          "org": "BAUET",
+          "when": "Jan 2025",
+          "text": "Confirms my work as a Lecturer in Information and Communication Engineering from December 2021.",
           "tech": [],
           "url": "",
           "image": "/uploads/bauet-job-mydbhxls.webp"
         },
         {
-          "title": "Cyber Security for Information Age: Practices and Challenges",
+          "title": "Judge, BAUET Business Fest 2.0",
           "group": "Certificate",
-          "org": "",
+          "org": "BAUET Business Club",
           "when": "",
-          "text": "",
+          "text": "Served on the judge panel for the Business Plan Presentation.",
           "tech": [],
+          "url": "",
+          "image": "/uploads/bauet-business-fest-judge.webp"
+        },
+        {
+          "title": "Cyber Security for Information Age: Practices and Challenges",
+          "group": "Training",
+          "org": "Islamic University of Technology (IUT), Department of CSE",
+          "when": "Jul 2022",
+          "text": "Completed a three-day short course on cyber security, 22 to 24 July 2022.",
+          "tech": [
+            "Cyber security"
+          ],
           "url": "",
           "image": "/uploads/all-achievement-certificate-page-0001-mydhf0nd.webp"
         },
         {
           "title": "Ethical Hacking Training (CEH Course, 12 Days)",
-          "group": "Certificate",
-          "org": "",
+          "group": "Training",
+          "org": "DASPiB, BdREN and Daffodil International University",
           "when": "",
-          "text": "",
-          "tech": [],
+          "text": "Took part in the 12-day Certified Ethical Hacker (CEH) course of the Developing Advanced Security Professionals in Bangladesh project.",
+          "tech": [
+            "Ethical hacking",
+            "Cyber security"
+          ],
           "url": "",
           "image": "/uploads/all-achievement-certificate-page-0003-mydhhf76.webp"
         },
         {
           "title": "CyberSAFE: Securing Assets for the End User (4 Days)",
-          "group": "Certificate",
-          "org": "",
+          "group": "Training",
+          "org": "DASPiB, BdREN and Daffodil International University",
           "when": "",
-          "text": "",
-          "tech": [],
+          "text": "Took part in a 4-day course on everyday security for end users.",
+          "tech": [
+            "Cyber security"
+          ],
           "url": "",
           "image": "/uploads/all-achievement-certificate-page-0002-mydhgduz.webp"
         },
         {
-          "title": "Advanced Web Programming Workshop",
-          "group": "Certificate",
-          "org": "",
-          "when": "",
-          "text": "",
-          "tech": [],
-          "url": "",
-          "image": "/uploads/all-achievement-certificate-page-0011-mydhvy5c.webp"
-        },
-        {
           "title": "Time Series Analysis Workshop",
-          "group": "Certificate",
-          "org": "",
-          "when": "",
-          "text": "",
-          "tech": [],
+          "group": "Training",
+          "org": "AI Expert Career",
+          "when": "Aug 2024",
+          "text": "Four-day workshop on time series forecasting: traditional methods, hybrid and ensemble models, model evaluation, validation and case studies.",
+          "tech": [
+            "Time series forecasting",
+            "Model evaluation"
+          ],
           "url": "",
           "image": "/uploads/mehedi-hasan-imran-03-mydbn5su.webp"
         },
         {
           "title": "Elevate Your Public Speaking",
-          "group": "Certificate",
-          "org": "",
-          "when": "",
-          "text": "",
-          "tech": [],
+          "group": "Training",
+          "org": "Bohubrihi",
+          "when": "May 2024",
+          "text": "Completed the Elevate Your Public Speaking course.",
+          "tech": [
+            "Public speaking"
+          ],
           "url": "",
           "image": "/uploads/public-speaking-page-0001-mydh6cal.webp"
         },
         {
           "title": "PowerPoint, Presentation design",
-          "group": "Certificate",
-          "org": "",
-          "when": "",
-          "text": "",
-          "tech": [],
+          "group": "Training",
+          "org": "Bohubrihi",
+          "when": "May 2024",
+          "text": "Completed the PowerPoint Fundamentals course.",
+          "tech": [
+            "PowerPoint"
+          ],
           "url": "",
           "image": "/uploads/powerpointcertificate-page-0001-mydh6q67.webp"
         },
         {
           "title": "Introduction to Data Analytics",
-          "group": "Certificate",
-          "org": "",
-          "when": "",
-          "text": "",
-          "tech": [],
+          "group": "Training",
+          "org": "Bohubrihi",
+          "when": "May 2024",
+          "text": "Completed the Introduction to Data Analytics course.",
+          "tech": [
+            "Data analytics"
+          ],
           "url": "",
           "image": "/uploads/dataanalyticscertificate-page-0001-mydh90yo.webp"
         },
         {
           "title": "Workshop on Methods of Instruction (MoI)",
-          "group": "Certificate",
-          "org": "",
-          "when": "",
-          "text": "",
-          "tech": [],
+          "group": "Training",
+          "org": "BAUET",
+          "when": "Dec 2021",
+          "text": "Three-day workshop on methods of instruction, 5 to 7 December 2021.",
+          "tech": [
+            "Teaching"
+          ],
           "url": "",
           "image": "/uploads/all-achievement-certificate-page-0004-mydhjx9p.webp"
         },
         {
-          "title": "BAUET Academic Excellence Scholarship",
-          "group": "Certificate",
-          "org": "",
-          "when": "",
-          "text": "",
+          "title": "Merit Scholarship, 1st Position (GPA 4.00)",
+          "group": "Award",
+          "org": "BAUET",
+          "when": "Oct 2019",
+          "text": "Awarded a scholarship for 1st position in the Summer 2019 semester, with a GPA of 4.00.",
           "tech": [],
           "url": "",
-          "image": "/uploads/all-achievement-certificate-page-0005-mydhl9if.webp"
+          "image": "/uploads/bauet-merit-2019.webp"
+        },
+        {
+          "title": "BAUET Academic Excellence Scholarship",
+          "group": "Award",
+          "org": "BAUET",
+          "when": "2017 – 2019",
+          "text": "Semester scholarship during my BSc in ICE. Certificates shown: Fall 2016, Summer 2017, Summer 2018 and Fall 2018.",
+          "tech": [],
+          "url": "",
+          "image": "/uploads/bauet-scholarships.webp"
         },
         {
           "title": "2nd Runner-up, BAUET Intra-University Project Fair 2019",
-          "group": "Certificate",
-          "org": "",
-          "when": "",
-          "text": "",
+          "group": "Award",
+          "org": "BAUET Automation and Robotics Club (BARC)",
+          "when": "Oct 2019",
+          "text": "Finished as 2nd Runner-up in project showcasing at the 2nd Intra-University Project Fair.",
           "tech": [],
           "url": "",
           "image": "/uploads/all-achievement-certificate-page-0006-mydhm4r0.webp"
         },
         {
-          "title": "Android App Development Training (200 Hours)",
+          "title": "BAUET Tech Fair 2018",
           "group": "Certificate",
-          "org": "",
-          "when": "",
-          "text": "",
+          "org": "BAUET",
+          "when": "May 2018",
+          "text": "Took part in the inter-university tech competition at BAUET on 10 May 2018.",
           "tech": [],
+          "url": "",
+          "image": "/uploads/all-achievement-certificate-page-0012-mydhwgi3.webp"
+        },
+        {
+          "title": "Android App Development Training (200 Hours)",
+          "group": "Training",
+          "org": "ICT Division, Government of Bangladesh",
+          "when": "Nov 2018",
+          "text": "Completed a 200-hour Android course from May to November 2018, in the Skill Development for Mobile Game and Application project.",
+          "tech": [
+            "Android"
+          ],
           "url": "",
           "image": "/uploads/all-achievement-certificate-page-0007-mydhp4wl.webp"
         },
         {
-          "title": "BAUET Scholarship, Summer 2018",
-          "group": "Certificate",
-          "org": "",
+          "title": "Idea Innovation Workshop for Mobile Games and Apps",
+          "group": "Training",
+          "org": "ICT Division, Government of Bangladesh",
           "when": "",
-          "text": "",
-          "tech": [],
+          "text": "Took part in a workshop on new ideas for mobile games and apps.",
+          "tech": [
+            "Mobile apps"
+          ],
           "url": "",
-          "image": "/uploads/all-achievement-certificate-page-0008-mydhqeqt.webp"
+          "image": "/uploads/ict-idea-innovation-workshop.webp"
         },
         {
-          "title": "BAUET Academic Excellence Scholarship",
-          "group": "Certificate",
-          "org": "",
-          "when": "",
-          "text": "",
-          "tech": [],
+          "title": "Advanced Web Programming Workshop",
+          "group": "Training",
+          "org": "BAUET, Department of ICE",
+          "when": "Oct 2019",
+          "text": "Completed a 6-hour workshop on advanced web programming.",
+          "tech": [
+            "Web programming"
+          ],
           "url": "",
-          "image": "/uploads/all-achievement-certificate-page-0009-mydhrj5g.webp"
-        },
-        {
-          "title": "BAUET Academic Excellence Scholarship",
-          "group": "Certificate",
-          "org": "",
-          "when": "",
-          "text": "",
-          "tech": [],
-          "url": "",
-          "image": "/uploads/all-achievement-certificate-page-0010-mydhtmf3.webp"
-        },
-        {
-          "title": "BAUET Tech Fair 2018",
-          "group": "Certificate",
-          "org": "",
-          "when": "",
-          "text": "",
-          "tech": [],
-          "url": "",
-          "image": "/uploads/all-achievement-certificate-page-0012-mydhwgi3.webp"
+          "image": "/uploads/all-achievement-certificate-page-0011-mydhvy5c.webp"
         }
       ]
     }
