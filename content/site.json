@@ -693,7 +693,7 @@
           "from": 2025.75,
           "to": 2026.67,
           "title": "Data and Analytics Engineer",
-          "place": "SpeedNet, Khulna, Bangladesh, Bangladesh",
+          "place": "SpeedNet, Khulna, Bangladesh",
           "text": "Building data pipelines and dashboards for SpeedNet's support, bandwidth and billing data.",
           "tech": [
             "Python",
